@@ -176,13 +176,14 @@ func ParseURL(s string) (*URL, error) {
 		}
 
 		// Handle string-valued parameters.
-		if name == "algorithm" {
+		switch name {
+		case "algorithm":
 			out.Algorithm = strings.ToUpper(value)
 			continue
-		} else if name == "issuer" {
+		case "issuer":
 			out.Issuer = value
 			continue
-		} else if name == "secret" {
+		case "secret":
 			out.RawSecret = value
 			continue
 		}
