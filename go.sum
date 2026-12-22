@@ -2,8 +2,8 @@ github.com/BurntSushi/toml v1.4.1-0.20240526193622-a339e1f7089c h1:pxW6RcqyfI9/k
 github.com/BurntSushi/toml v1.4.1-0.20240526193622-a339e1f7089c/go.mod h1:ukJfTF/6rtPPRCnwkur4qwRxa8vTRFBF0uk2lLoLwho=
 github.com/creachadair/mds v0.32.0 h1:I/0CBg/YeUcLJhg8BPcqAR4Lh8LEz10d57Z6jr9uMdA=
 github.com/creachadair/mds v0.32.0/go.mod h1:bkcawiItEpkrhKwQZHaOVGGFgPG3lxYGC4qg2b4p4Mw=
-github.com/creachadair/wirepb v0.0.0-20261012173936-dd7bf07921bf h1:I2ISx7ap6todhYXKaYGPGFRWzIT0rcO7KS9CrzKDjxk=
-github.com/creachadair/wirepb v0.0.0-20261012173936-dd7bf07921bf/go.mod h1:DdF8ZN3hdEiNMIoIuLe/M1JheDgL25dvkq1og4yJZbk=
+github.com/creachadair/wirepb v0.0.0-20261218194606-6a068bc25405 h1:Y9MFgxhlEocMsI4Qaq/58uT6J1cxiWCUnp8LM9KB394=
+github.com/creachadair/wirepb v0.0.0-20261218194606-6a068bc25405/go.mod h1:DdF8ZN3hdEiNMIoIuLe/M1JheDgL25dvkq1og4yJZbk=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
 github.com/google/go-cmp v0.7.0/go.mod h1:pXiqmnSA92OHEEa9HXL2W4E7lf9JzCmGVUdgjX3N/iU=
 golang.org/x/exp/typeparams v0.0.0-20231108232855-2478ac86f678 h1:1P7xPZEwZMoBoz0Yze5Nx2/4pxj6nw9ZqHWXqP0iRgQ=
